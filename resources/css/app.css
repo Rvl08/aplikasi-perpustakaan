@@ -1,0 +1,16 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+    .material-symbols-outlined {
+        font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    }
+}
+
+@layer utilities {
+    .dot-pattern {
+        background-image: radial-gradient(#e4e4e7 1px, transparent 1px);
+        background-size: 20px 20px;
+    }
+}
